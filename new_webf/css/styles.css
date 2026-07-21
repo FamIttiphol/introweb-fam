@@ -1,0 +1,85 @@
+body{
+    background-color: rgb(170, 227, 244);
+}
+h1 {
+    color :bisque;
+    font-size: 30px;
+}
+h2 {color: darkgreen;
+}
+h3 {color: darksalmon;
+}
+h4 {color: chocolate;
+}
+a:link {
+  color: green;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:visited {
+  color: pink;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color: rgb(194, 92, 193);
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+a:active {
+  color: rgb(200, 200, 149);
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+
+
+*{
+    box-sizing: border-box;
+}
+
+
+
+header{
+    background-color: bisque;
+    font-family: Verdana;
+    font-size: 80px;
+    padding: 30px;
+    text-align: center;
+}
+nav{
+    float: left;
+    width: 25%;
+    height: 300px;
+    padding: 20px;
+    background-color: burlywood;
+}
+article{
+    float: left;
+    width: 50%;
+    height: 300px;
+    padding: 20px;
+    background-color: rgb(153, 169, 199);
+}
+article2{
+    float: left;
+    width: 25%;
+    height: 300px;
+    padding: 20px;
+    background-color: rgb(203, 215, 131);
+}
+footer{
+    height: 150;
+    background-color: darkgrey;
+    font-size: 80px;
+    text-align: center;
+}
+
+@media(max-width:600px){
+    nav , article{
+        width:100%;
+        height: auto;
+    }
+}
